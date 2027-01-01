@@ -31,7 +31,7 @@ jobs:
           uv pip install .
       - name: Run
         run: |
-          uv run simple_comet --enable-status --http-port=4080 &
+          .venv/bin/simple_comet --enable-status --http-port=4080 &
           sleep 2
       - name: Test with nosetests
         run: |
